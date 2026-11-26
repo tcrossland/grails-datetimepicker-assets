@@ -1,5 +1,7 @@
 # Grails plugin: Bootstrap date and datetime picker assets
 
+> **Unmaintained.** This plugin was written for Grails 2 and hasn't changed since 2015. The repository is archived and kept for reference.
+
 Provides assets for Bootstrap date and datetime picker widgets:
 
  * [bootstrap-datepicker](https://github.com/eternicode/bootstrap-datepicker)
